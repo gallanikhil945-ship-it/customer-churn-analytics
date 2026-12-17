@@ -1,2 +1,11 @@
-# customer-churn-analytics
-Customer churn analysis on telecom data using Python, SQL and machine learning. Includes data cleaning, churn comparison by contract and internet service, K-Means customer segmentation, Logistic Regression and Random Forest models, and charts that highlight the main churn drivers to support better retention decisions.
+# Customer Segmentation and Churn Analytics
+Dataset: Telco Customer Churn (Kaggle)
+
+Run:
+python churn_project.py
+
+Features:
+- SQL analysis with SQLite
+- Customer segmentation with K-Means
+- Churn prediction with Logistic Regression & Random Forest
+- Charts for churn drivers
